@@ -33,7 +33,7 @@ Procedure
 ________________________________________
 Observation
 
-
+https://github.com/mrishikesh2008/EXP-7-Simulation-of-Frequency-Response-of-Common-Emitter-CE-Configuration/tree/main
 
 
 1. AC Input Waveform
